@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Layout</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { display: flex; flex-direction: column; gap: 10px; }
+
+    .box {
+      background-color: #e8eef2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    header { padding: 30px; }
+
+    nav { padding: 20px; }
+
+    .content-row {
+      display: flex;
+      gap: 10px;
+      height: 450px;
+    }
+
+    .sidebar { width: 220px; flex-shrink: 0; }
+
+    .main { flex: 1; }
+
+    footer { padding: 20px; }
+  </style>
+</head>
+<body>
+
+  <header class="box">Header</header>
+
+  <nav class="box">Navigation Menu</nav>
+
+  <div class="content-row">
+    <div class="box sidebar">Content</div>
+    <div class="box main">Main Content</div>
+    <div class="box sidebar">Content</div>
+  </div>
+
+  <footer class="box">Footer</footer>
+
+</body>
+</html>
